@@ -116,7 +116,7 @@ flutter run
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+© 2026 Green Matrix Travel Solution Sdn Bhd. All rights reserved. This codebase is published for portfolio and evaluation purposes only; no permission is granted to copy, modify, or distribute it without prior written permission from the copyright holder. See [LICENSE](LICENSE) for details.
 
 ## Developer
 
