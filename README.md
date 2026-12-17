@@ -122,4 +122,4 @@ flutter run
 
 Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer specializing in native-heavy iOS/Android apps and full-cycle product development.
 
-Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app) · Upwork: [Md Erfan Hasnat](https://www.upwork.com/freelancers/~0195c4912b0e4b973f)
+Portfolio: [shawon-flutter.vercel.app](https://shawon-flutter.vercel.app) · LinkedIn: [Md. Erfan Hasnat](https://www.linkedin.com/in/erfan-hasnat-shawon-6471b238a)
